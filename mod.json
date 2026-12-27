@@ -1,0 +1,11 @@
+{
+  "geode": "5.0.0",
+  "gd": {
+    "android": "2.208"
+  },
+  "id": "woopie.prism_hud",
+  "name": "PRISM HUD",
+  "version": "v1.0.0",
+  "developer": "Woopie",
+  "description": "A beautiful and useful Geometry Dash HUD."
+}
