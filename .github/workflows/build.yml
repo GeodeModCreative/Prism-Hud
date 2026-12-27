@@ -1,0 +1,28 @@
+name: Build PRISM HUD
+
+on:
+  push:
+    branches:
+      - "**"
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build Android 64-bit
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build mod
+        uses: geode-sdk/build-geode-mod@main
+        id: build
+        with:
+          target: Android64
+
+      - name: Upload mod
+        uses: actions/upload-artifact@v7
+        with:
+          name: PRISM-HUD-Android64
+          path: ${{ steps.build.outputs.build-output }}
+        
